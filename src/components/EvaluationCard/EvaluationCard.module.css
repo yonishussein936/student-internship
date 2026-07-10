@@ -1,0 +1,95 @@
+.card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  margin-bottom: 10px;
+  transition: box-shadow var(--transition-fast);
+}
+.card:hover {
+  box-shadow: var(--shadow-sm);
+}
+.card:last-child {
+  margin-bottom: 0;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.type {
+  color: var(--text-500);
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.due {
+  font-size: 0.74rem;
+  color: var(--text-500);
+}
+
+.statusTag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+.upcoming { background: var(--accent-blue-soft); color: var(--accent-blue); }
+.overdue { background: var(--accent-coral-soft); color: var(--accent-coral); }
+.done { background: var(--accent-sprout-soft); color: var(--accent-sprout-dark); }
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface-1);
+  color: var(--text-700);
+}
+.actionBtn:hover:not(:disabled) {
+  background: var(--surface-2);
+}
+.actionBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.completeBtn:hover:not(:disabled) {
+  color: var(--accent-sprout-dark);
+  border-color: var(--accent-sprout);
+}
+
+.linkBtn {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  background: none;
+  border: none;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--accent-blue);
+}
+.linkBtn:hover {
+  text-decoration: underline;
+}

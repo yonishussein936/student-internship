@@ -1,0 +1,142 @@
+.shell {
+  min-height: 100vh;
+  background: var(--surface-0);
+}
+
+.main {
+  transition: margin-left var(--transition-med);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  padding: 24px 28px 60px;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.pageTitle {
+  font-size: 1.5rem;
+}
+
+.pageSubtitle {
+  color: var(--text-500);
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dateChip {
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: var(--surface-1);
+  border: 1px solid var(--line);
+  font-size: 0.8rem;
+  color: var(--text-700);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.simulateErrorBtn {
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: var(--accent-coral-soft);
+  border: 1px solid transparent;
+  font-size: 0.78rem;
+  color: var(--accent-coral);
+  font-weight: 700;
+  white-space: nowrap;
+  transition: filter var(--transition-fast);
+}
+.simulateErrorBtn:hover {
+  filter: brightness(0.95);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr var(--right-rail-w);
+  gap: 20px;
+  align-items: start;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.evaluationsCard {
+  background: var(--surface-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+}
+
+.sectionTitle {
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.emptyText {
+  font-size: 0.84rem;
+  color: var(--text-500);
+}
+
+@media (max-width: 1180px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  .rightColumn {
+    order: -1;
+  }
+}
+
+@media (max-width: 900px) {
+  .main {
+    margin-left: var(--sidebar-w-collapsed) !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+  .content {
+    padding: 18px 14px 48px;
+  }
+}

@@ -1,0 +1,64 @@
+.card {
+  background: var(--surface-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.title {
+  font-size: 1.02rem;
+}
+
+.toggleGroup {
+  display: flex;
+  background: var(--surface-2);
+  border-radius: 10px;
+  padding: 3px;
+}
+
+.toggleBtn {
+  border: none;
+  background: none;
+  padding: 6px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-500);
+  border-radius: 8px;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.activeToggle {
+  background: var(--surface-1);
+  color: var(--accent-sprout-dark);
+  box-shadow: var(--shadow-sm);
+}
+
+.chartWrap {
+  margin-top: 4px;
+}
+
+.tooltip {
+  background: var(--ink-900);
+  color: var(--text-inverse);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+}
+
+.tooltipLabel {
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.tooltipValue {
+  color: var(--text-inverse-muted);
+}

@@ -1,0 +1,98 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(16, 19, 28, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+  animation: fade-in var(--transition-fast);
+}
+
+.dialog {
+  width: 340px;
+  background: var(--surface-1);
+  border-radius: var(--radius-lg);
+  padding: 26px 24px 22px;
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+  animation: pop-in var(--transition-med);
+}
+
+.iconWrap {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+  font-size: 1.3rem;
+}
+
+.iconWrap.danger {
+  background: var(--accent-coral-soft);
+  color: var(--accent-coral);
+}
+.iconWrap.neutral {
+  background: var(--accent-blue-soft);
+  color: var(--accent-blue);
+}
+
+.title {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.message {
+  color: var(--text-500);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: var(--radius-sm);
+  border: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: filter var(--transition-fast), transform var(--transition-fast);
+}
+.btn:hover {
+  filter: brightness(0.96);
+}
+.btn:active {
+  transform: scale(0.98);
+}
+
+.cancelBtn {
+  background: var(--surface-2);
+  color: var(--text-700);
+}
+
+.dangerBtn {
+  background: var(--accent-coral);
+  color: #fff;
+}
+
+.confirmBtn {
+  background: var(--accent-sprout);
+  color: #fff;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pop-in {
+  from { opacity: 0; transform: scale(0.94) translateY(6px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
